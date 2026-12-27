@@ -1,0 +1,5 @@
+Model,CV MAE,CV Std,Best Parameters,Training Time
+Ridge Regression,909.2173686026634,178.58325803140343,{'model__alpha': 0.1},1.16
+Random Forest,1303.9975171232877,445.5384975205598,"{'model__max_depth': None, 'model__min_samples_leaf': 1}",9.64
+Extra Trees,1382.1434931506847,361.7465351426628,"{'model__max_depth': None, 'model__min_samples_leaf': 1}",4.4
+Baseline,1987.7374429223744,811.6023481166652,{},3.61
